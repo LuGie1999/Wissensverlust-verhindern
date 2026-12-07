@@ -222,6 +222,11 @@ ul.plain li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;he
 .measure p{font-size:.95rem;color:var(--muted)}
 .placeholder{border:2px dashed var(--accent);background:var(--accent-soft);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:6px}
 .placeholder .label{color:var(--ink)}
+.callout{background:var(--accent-soft);border-left:4px solid var(--tc,var(--accent));border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.callout .label{color:var(--ink)}
+.demo-btn{align-self:flex-start;font:500 .78rem var(--mono);letter-spacing:.02em;background:var(--paper);color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.demo-btn:hover{color:var(--ink);border-color:var(--muted)}
+.demo-btn[disabled]{cursor:default;opacity:.8}
 .owner{font:500 .8rem var(--mono);color:var(--muted)}
 
 .check{display:flex;flex-direction:column;gap:8px}
@@ -466,7 +471,6 @@ footer .label{color:var(--on-brand);opacity:.75}
       </div>
     </li>
   </ol>
-  <div class="placeholder"><span class="label">Platzhalter</span><p>Hier können Zeiträume und Maßnahmen an euer Konzept angepasst werden.</p></div>
 </section>
 
 <!-- NOTFALL -->
@@ -518,7 +522,6 @@ footer .label{color:var(--on-brand);opacity:.75}
     <li id="q-sun"><p>Sun, Y./Hong, J.-C./Ye, J.-H. (2022): <em>The effects of employees’ perceived intrinsic motivation on knowledge sharing and creative self-efficacy.</em> Frontiers in Psychology, 12, Artikel 762994.</p>
       <div class="refmeta"><a href="https://doi.org/10.3389/fpsyg.2021.762994" target="_blank" rel="noopener">DOI ↗</a><button class="link" data-go="rout">Zitiert in Dach · Routinen</button></div></li>
   </ol>
-  <div class="placeholder"><span class="label">Hinweis</span><p>Aufgeführt sind die Quellen, die auf der Website zitiert werden. Weitere Titel aus den Wissenslandkarten können ergänzt werden. Seitenzahlen lassen sich direkt in die Angaben im Text eintragen, z. B. (North 2021, S. 37).</p></div>
 </section>
 
 </main>
@@ -568,7 +571,7 @@ const chapters = {
     <p>Besonders schützenswert ist Wissen mit mindestens einem dieser Merkmale:</p>
     <div class="models"><span class="chip">selten</span><span class="chip">hohe Fehlerfolgen</span><span class="chip">prozessrelevant</span><span class="chip">erfahrungsgebunden</span><span class="chip">schwer ersetzbar</span><span class="chip">rechtsrelevant</span></div>
   </div>
-  <div class="placeholder"><span class="label">Wirkung der Kultur</span><p>Eine gelebte Wissenskultur trägt Wissensbewahrung und Wissensnutzung <button class="cite" data-cite="q-probst">(Probst et al. 2006)</button> sowie den Wissenstransfer <button class="cite" data-cite="q-nonaka2012">(Nonaka/Takeuchi 2012)</button>. Ziel ist eine zukunftsfähige Verwaltung, die auch bei ungeplanten Personalausfällen handlungsfähig bleibt. <button class="link" data-go="abh">Transfer in Säule 1 →</button> <button class="link" data-go="doku">Bewahrung in Säule 2 →</button></p></div>
+  <div class="callout"><span class="label">Wirkung der Kultur</span><p>Eine gelebte Wissenskultur trägt Wissensbewahrung und Wissensnutzung <button class="cite" data-cite="q-probst">(Probst et al. 2006)</button> sowie den Wissenstransfer <button class="cite" data-cite="q-nonaka2012">(Nonaka/Takeuchi 2012)</button>. Ziel ist eine zukunftsfähige Verwaltung, die auch bei ungeplanten Personalausfällen handlungsfähig bleibt. <button class="link" data-go="abh">Transfer in Säule 1 →</button> <button class="link" data-go="doku">Bewahrung in Säule 2 →</button></p></div>
   <div class="models"><span class="label">Quellen</span><button class="chip cite" data-cite="q-schein">Schein/Schein 2018</button><button class="chip cite" data-cite="q-argyris">Argyris/Schön 2024</button><button class="chip cite" data-cite="q-probst">Probst et al. 2006</button><button class="chip cite" data-cite="q-nonaka2012">Nonaka/Takeuchi 2012</button><button class="chip cite" data-cite="q-hill">Hill 2025</button></div>`,
     checks:["Führungskräfte leben Wissensteilung sichtbar vor","Fragen und Fehler können ohne Nachteile angesprochen werden","Für Wissensaustausch ist Zeit offiziell eingeplant","Wissensbeiträge werden anerkannt","Kritisches Wissen ist benannt"]},
   abh:{color:"--c-abh",part:"Säule 1",title:"Abhängigkeiten reduzieren",owner:"Luca Giesen",
@@ -638,7 +641,7 @@ const chapters = {
       <div class="sheet col"><span class="label">Kurzfristig · beim Abgang</span><ul class="plain"><li>Expert Debriefing</li><li>Strukturierte Übergabe</li><li>Daten &amp; Zugänge sichern</li><li>Offene Vorgänge &amp; Fristen</li><li>Netzwerk übergeben</li></ul><button class="link" data-go="notfall">Zur Notfall-Checkliste →</button></div>
     </div>
   </div>
-  <div class="placeholder"><span class="label">Schnittstelle zum Fundament</span><p>Alle Methoden wirken nur mit Wissenskultur und Vertrauen, Transparenz und Wertschätzung, Führung als Vorbild und einem festen Zeitbudget für Wissensarbeit. Unterstützend helfen vernetzte Plattformen und KI-gestützte Interviews. <button class="link" data-go="kultur">Mehr im Kapitel Kultur →</button></p></div>`,
+  <div class="callout"><span class="label">Schnittstelle zum Fundament</span><p>Alle Methoden wirken nur mit Wissenskultur und Vertrauen, Transparenz und Wertschätzung, Führung als Vorbild und einem festen Zeitbudget für Wissensarbeit. Unterstützend helfen vernetzte Plattformen und KI-gestützte Interviews. <button class="link" data-go="kultur">Mehr im Kapitel Kultur →</button></p></div>`,
     checks:["Kritische Prozesse und ihre Wissensträger sind bekannt","Kein kritischer Prozess hat einen Bus-Faktor von 1","Vertretungen arbeiten regelmäßig mit","Absehbare Abgänge sind in der Nachfolgeplanung erfasst","Externe Kontakte sind mehreren Personen bekannt"]},
   doku:{color:"--c-doku",part:"Säule 2",title:"Dokumentation & Wissensdatenbank",owner:"Björn Brauner",
     q:"Wie können Dokumentation und Wissensdatenbanken zur Sicherung von organisationsrelevantem Wissen bei unplanmäßigem Personalausfall beitragen?",
@@ -718,7 +721,7 @@ const chapters = {
       <div><dt>IT-Tools</dt><dd>Kollaborationstools, Dokumentenmanagementsysteme, interne Suchmaschinen, Wissensbasen und Lernmanagementsysteme. <button class="link" data-go="doku">Säule 2 →</button></dd></div>
     </dl>
   </div>
-  <div class="placeholder"><span class="label">Das Prinzip auf dieser Seite</span><p>Die Website nutzt den Ablauf selbst: Der Selbstcheck ist die Handlung, das reparierte Bauteil am Haus die Belohnung.</p></div>
+  <div class="callout"><span class="label">Das Prinzip auf dieser Seite</span><p>Die Website nutzt den Ablauf selbst: Der Selbstcheck ist die Handlung, das reparierte Bauteil am Haus die Belohnung.</p></div>
   <div class="models"><span class="label">Quellen</span><button class="chip cite" data-cite="q-gardner">Gardner et al. 2023</button><button class="chip cite" data-cite="q-akash">Akash/Chowdhury 2025</button><button class="chip cite" data-cite="q-sun">Sun et al. 2022</button><button class="chip cite" data-cite="q-besinger">Besinger et al. 2025</button></div>`,
     checks:["Es gibt feste Auslöser für die Dokumentation","Dokumentation ist an bestehende Arbeitsroutinen gekoppelt","Die Routine startet klein und wächst schrittweise","Der Nutzen der Dokumentation wird sichtbar gemacht","Vorlagen und Werkzeuge sind direkt am Arbeitsplatz verfügbar"]}
 };
@@ -740,15 +743,16 @@ function checklist(id,items,color){
   items.forEach((t,i)=>{
     const l=document.createElement("label");const cb=document.createElement("input");
     cb.type="checkbox";cb.id=id+"-"+i;cb.checked=!!saved[i];
-    cb.addEventListener("change",()=>{store("wh-"+id,[...box.querySelectorAll("input")].map(x=>x.checked));upd(true);if(chapters[id])updateMini(true)});
+    cb.addEventListener("change",()=>{store("wh-"+id,[...box.querySelectorAll("input")].map(x=>x.checked));upd(true);if(chapters[id]){updateMini(true);demoState()}});
     const s=document.createElement("span");s.textContent=t;l.append(cb,s);box.append(l)});
   box.append(done);upd(false);return [box,prog];
 }
 
 const emojis=["🎉","🥳","⭐","✨","👏","🏆","✅","🙌"];
 function pick(){return ["🎉","🥳","🏆","🙌"][Math.floor(Math.random()*4)]}
+let quiet=false;
 function burst(el){
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  if(quiet||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
   const r=el.getBoundingClientRect(),x=r.left+36,y=r.top+r.height/2;
   for(let i=0;i<18;i++){
     const e=document.createElement("span");e.className="confetti";e.textContent=emojis[i%emojis.length];document.body.append(e);
@@ -765,7 +769,7 @@ order.forEach((key,idx)=>{
     <span class="label part"><span class="dot"></span>${c.part}</span>
     <h1>${c.title}</h1>
     <p class="question">${c.q}</p>
-    <span class="owner">Bearbeitet von: ${c.owner||"[Name eintragen]"}</span>
+    <span class="owner">Bearbeitet von: ${c.owner}</span>${key==="abh"?'<button class="demo-btn" data-demo>Für die Präsentation: Kultur, Dokumentation und Routinen abhaken</button>':""}
   </div>
   <div class="cols">
     <div class="sheet" style="display:flex;flex-direction:column;gap:12px"><span class="label">Das Problem</span><ul class="plain">${c.problem.map(p=>"<li>"+p+"</li>").join("")}</ul></div>
@@ -774,7 +778,7 @@ order.forEach((key,idx)=>{
   ${c.measures?`<div style="display:flex;flex-direction:column;gap:12px"><h2>Maßnahmen</h2>
     <div class="measures">${c.measures.map(m=>`<div class="measure"><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join("")}</div>
   </div>`:""}
-  ${c.extra||'<div class="placeholder"><span class="label">Platzhalter</span><p>Hier kommen die Inhalte aus eurer Wissenslandkarte zu diesem Thema: Quellen, Modelle, weitere Maßnahmen.</p></div>'}
+  ${c.extra||''}
   <div class="sheet" style="display:flex;flex-direction:column;gap:12px" data-check><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline"><h2>Selbstcheck</h2></div></div>
   <div class="pager">
     <button class="btn ghost" data-go="${prev||"start"}">← ${prev?names[prev]:"Übersicht"}</button>
@@ -813,7 +817,7 @@ function updateHouse(animate){
 }
 document.getElementById("repair-reset").addEventListener("click",()=>{
   parts.forEach(k=>document.querySelectorAll('[data-view="'+k+'"] .check input').forEach(i=>{if(i.checked){i.checked=false;i.dispatchEvent(new Event("change"))}}));
-  updateHouse(true);updateMini(false);renderFall()});
+  updateHouse(true);updateMini(false);renderFall();demoState()});
 const mini=document.createElement("button");mini.className="mini";mini.dataset.go="start";
 mini.innerHTML='<span class="mini-t"><span>Wissenshaus</span><b id="mini-n"></b></span>';
 const msvg=document.querySelector(".house svg").cloneNode(true);
@@ -831,7 +835,7 @@ function updateMini(pulse){
   if(pulse&&lastMini!==null&&n!==lastMini){mini.classList.remove("pulse");void mini.offsetWidth;mini.classList.add("pulse");if(n===4)setTimeout(()=>burst(mini),600)}
   lastMini=n;
 }
-updateHouse(false);updateMini(false);
+updateHouse(false);updateMini(false);demoState();
 const fallEvents=[
   {when:"Montag",part:null,title:"Frau Meier fällt aus",text:"Um 7:45 Uhr meldet sich Frau Meier auf unbestimmte Zeit ab. 140 offene BK-Verfahren mit Auslandsbezug liegen auf ihrem Tisch."},
   {when:"Tag 1",part:"abh",
@@ -884,6 +888,12 @@ function replayBus(force){const old=document.querySelector(".busbox");if(!old)re
   const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const n=old.cloneNode(true);n.classList.remove("play","idle");n.classList.add(force||!reduce?"play":"idle");old.replaceWith(n)}
 document.addEventListener("click",e=>{if(e.target.closest("[data-replay]"))replayBus(true)});
+function demoState(){const b=document.querySelector("[data-demo]");if(!b)return;const done=["kultur","doku","rout"].every(isDone);
+  b.disabled=done;b.textContent=done?"✓ Kultur, Dokumentation und Routinen sind abgehakt":"Für die Präsentation: Kultur, Dokumentation und Routinen abhaken"}
+document.addEventListener("click",e=>{if(!e.target.closest("[data-demo]"))return;
+  quiet=true;
+  ["kultur","doku","rout"].forEach(k=>document.querySelectorAll('[data-view="'+k+'"] .check input').forEach(i=>{if(!i.checked){i.checked=true;i.dispatchEvent(new Event("change"))}}));
+  quiet=false;updateMini(true);demoState()});
 function go(v){
   document.body.dataset.page=v;
   if(v==="abh")requestAnimationFrame(()=>replayBus(false));
